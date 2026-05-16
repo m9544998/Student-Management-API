@@ -8,7 +8,7 @@ A simple  student management built with python and flask
 2. cheak students 
 3. cheak student from ID 
 4. Student delete 
-5. SQLite Database mein automatically 
+5. SQLite Database mein automatically  
 
 ```
 # Files
@@ -93,7 +93,7 @@ Running on http://127.0.0.1:5000
 - **JSON** — Data send aur receive karna
 - **Error Handling** — Errors 
 ```
-
+user name: MAHEEN ASAD
 ---
 
 
