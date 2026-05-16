@@ -32,11 +32,11 @@ Running on http://127.0.0.1:5000
  ```
 | Method | Endpoint | Kaam |
 |--------|----------|------|
-| GET | `/` | API check karo |
-| POST | `/add_student` | Student add karo |
-| GET | `/students` | Saare students dekho |
-| GET | `/student/1` | ID 1 ka student dekho |
-| DELETE | `/delete_student/1` | ID 1 ka student
+| GET | `/` | API check |
+| POST | `/add_student` | Student add |
+| GET | `/students` | cheak all students |
+| GET | `/student/1` |  cheak ID 1 student  |
+| DELETE | `/delete_student/1` | ID 1 student
 
 ```
 # Student Add karne ka Tarika
